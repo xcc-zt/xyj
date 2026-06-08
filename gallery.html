@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery — Journey to the West</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ====== Flowing line background ====== -->
+    <div class="bg-lines">
+      <svg
+        viewBox="0 0 1440 900"
+        preserveAspectRatio="xMidYMid slice"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <defs>
+          <linearGradient id="gal-g1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="rgba(13,148,136,0.12)" />
+            <stop offset="100%" stop-color="rgba(37,99,235,0.06)" />
+          </linearGradient>
+          <linearGradient id="gal-g2" x1="100%" y1="100%" x2="0%" y2="0%">
+            <stop offset="0%" stop-color="rgba(180,83,9,0.08)" />
+            <stop offset="100%" stop-color="rgba(180,83,9,0)" />
+          </linearGradient>
+        </defs>
+        <rect
+          x="80"
+          y="80"
+          width="200"
+          height="150"
+          rx="4"
+          fill="none"
+          stroke="rgba(37,99,235,0.06)"
+          stroke-width="1"
+          opacity="0.5"
+        />
+        <rect
+          x="1160"
+          y="600"
+          width="180"
+          height="130"
+          rx="4"
+          fill="none"
+          stroke="rgba(180,83,9,0.05)"
+          stroke-width="1"
+          opacity="0.5"
+        />
+        <rect
+          x="1050"
+          y="80"
+          width="120"
+          height="90"
+          rx="4"
+          fill="none"
+          stroke="rgba(13,148,136,0.05)"
+          stroke-width="0.8"
+          opacity="0.4"
+        />
+        <line
+          x1="0"
+          y1="0"
+          x2="1440"
+          y2="900"
+          stroke="rgba(0,0,0,0.03)"
+          stroke-width="0.5"
+        />
+        <line
+          x1="1440"
+          y1="0"
+          x2="0"
+          y2="900"
+          stroke="rgba(0,0,0,0.03)"
+          stroke-width="0.5"
+        />
+        <path
+          d="M-100,450 Q300,300 720,450 T1540,350"
+          fill="none"
+          stroke="url(#gal-g1)"
+          stroke-width="1.2"
+          opacity="0.6"
+        />
+        <path
+          d="M-100,500 Q350,370 720,500 T1540,400"
+          fill="none"
+          stroke="url(#gal-g1)"
+          stroke-width="0.7"
+          opacity="0.35"
+        />
+        <path
+          d="M-100,700 Q400,600 800,700 T1540,620"
+          fill="none"
+          stroke="url(#gal-g2)"
+          stroke-width="1"
+          opacity="0.5"
+        />
+        <circle
+          cx="100"
+          cy="155"
+          r="30"
+          fill="none"
+          stroke="rgba(37,99,235,0.05)"
+          stroke-width="0.8"
+        />
+        <circle
+          cx="1250"
+          cy="665"
+          r="25"
+          fill="none"
+          stroke="rgba(180,83,9,0.04)"
+          stroke-width="0.8"
+        />
+        <circle cx="500" cy="100" r="2" fill="rgba(13,148,136,0.12)" />
+        <circle cx="900" cy="300" r="1.5" fill="rgba(37,99,235,0.10)" />
+        <circle cx="300" cy="700" r="2" fill="rgba(180,83,9,0.08)" />
+        <circle cx="1300" cy="200" r="1.8" fill="rgba(13,148,136,0.08)" />
+      </svg>
+    </div>
+    <div class="bg-glow bg-glow--teal"></div>
+    <div class="bg-glow bg-glow--warm"></div>
+
+    <!-- PC Navigation -->
+    <nav class="navbar">
+      <div class="navbar-inner">
+        <a href="index.html" class="nav-logo">
+          <span>Journey to the West</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="intro.html">Introduction</a></li>
+          <li><a href="chapters.html">Classic Chapters</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+        </ul>
+        <button class="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Sidebar -->
+    <div class="mobile-overlay"></div>
+    <div class="mobile-sidebar">
+      <div class="sidebar-header">
+        <span>Journey to the West</span>
+      </div>
+      <ul class="sidebar-nav">
+        <li>
+          <a href="index.html"><span class="nav-icon">🏠</span>Home</a>
+        </li>
+        <li>
+          <a href="intro.html"><span class="nav-icon">📖</span>Introduction</a>
+        </li>
+        <li>
+          <a href="chapters.html"
+            ><span class="nav-icon">📜</span>Classic Chapters</a
+          >
+        </li>
+        <li>
+          <a href="gallery.html" class="active"
+            ><span class="nav-icon">🖼️</span>Gallery</a
+          >
+        </li>
+      </ul>
+      <div class="sidebar-divider"></div>
+      <div class="sidebar-footer">© 2026 Journey to the West Fan Site</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="page-content">
+      <div class="page-title">
+        <h1>🖼️ Gallery</h1>
+        <p>
+          A curated collection of classic scenes, character portraits, demons
+          and monsters, and cultural adaptations from Journey to the West.
+          Experience the visual feast.
+        </p>
+      </div>
+
+      <!-- Classic Scenes -->
+      <section class="section">
+        <h2><span class="icon">🎨</span> Classic Scenes</h2>
+        <p>
+          From Flower Fruit Mountain to Vulture Peak, from the Heavenly Court to
+          the Underworld, Journey to the West constructs a magnificent
+          mythological world. The following scenes are the most memorable
+          visuals from the novel.
+        </p>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/hgs.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Blessed Land of Flower Fruit Mountain, Grotto-Heaven of the Water
+              Curtain Cave
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/ptdh.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              The Great Sage crashes the Peach Banquet
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/rl.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              The Buddha imprisons Sun Wukong under the mountain
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/tsst.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Removing the six-word mantra, Wukong regains freedom
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/bg.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              The White Bone Demon transforms three times to deceive Tang
+              Sanzang
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/bjs.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Eight hundred li of flames block the westward road
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/n.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              The Queen of Women's Kingdom falls for Tang Sanzang
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/qzj.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              The pilgrims obtain the true scriptures at Vulture Peak
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Character Portraits -->
+      <section class="section">
+        <h2><span class="icon">👤</span> Character Portraits</h2>
+        <p>
+          Journey to the West has created a series of unforgettable iconic
+          figures. Each pilgrim has unique appearance features and signature
+          weapons.
+        </p>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/swk.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Sun Wukong's classic image — Ruyi Jingu Bang, tiger-skin skirt,
+              phoenix-wing purple-gold crown
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/zbj.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Zhu Bajie's classic image — Nine-Toothed Rake, black face, big
+              ears, long snout
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/shs.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Sha Wujing's classic image — Demon-Subduing Staff, blue face,
+              unkempt red hair
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/t.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Tang Sanzang's classic image — Brocade Kasaya, Nine-Ringed Staff,
+              Vairocana Hat
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Demons and Monsters -->
+      <section class="section">
+        <h2><span class="icon">👹</span> Demons and Monsters</h2>
+        <p>
+          Along the pilgrimage road are numerous demons — some are mounts of
+          heavenly beings who escaped, others are spirits who cultivated in the
+          mountains. They range from cruel and cunning to ambiguous, forming the
+          most exciting chapters of the Westward journey.
+        </p>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/nmw.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Great Sage Who Pacifies Heaven — foremost of the Seven Great
+              Sages, can transform into a thousand-zhang white bull
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/bgj.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Corpse Demon of White Tiger Ridge — transforms three times to
+              deceive Tang Sanzang
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/hhe.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Holy Infant King — breathes Samadhi True Fire, later becomes
+              Sudhana Boy
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/xzj.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Pipa Cave Scorpion Spirit — even the Buddha was stung by her
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/stl.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Three Demon Kings of Lion Camel Ridge — the Great Peng is the
+              Buddha's uncle
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/zzj.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Seven Spider Spirits of Silken Cave — spin webs to trap Tang
+              Sanzang
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+              <img
+                src="./images/imgs/hpdg.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Yellow-Robed Demon of Bowl Son Mountain — a heavenly star who
+              descended to earth
+            </div>
+          </div>
+
+          <div class="gallery-item">
+            <div class="gallery-placeholder">
+             <img
+                src="./images/imgs/dp.jpg"
+                style="width: 100%; height: 100%; object-fit: cover"
+              />
+            </div>
+            <div class="gallery-caption">
+              Lion Camel Ridge Great Peng — one flap covers ninety thousand li,
+              faster than the Somersault Cloud
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <p>
+        © 2026 Journey to the West Fan Site · A Tribute to Chinese Classical
+        Literature
+      </p>
+    </footer>
+
+    <script type="module" src="js/nav.js"></script>
+  </body>
+</html>

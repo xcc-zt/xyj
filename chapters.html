@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Classic Chapters — Journey to the West</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ====== Flowing line background ====== -->
+    <div class="bg-lines">
+      <svg
+        viewBox="0 0 1440 900"
+        preserveAspectRatio="xMidYMid slice"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <defs>
+          <linearGradient id="ch-g1" x1="0%" y1="50%" x2="100%" y2="50%">
+            <stop offset="0%" stop-color="rgba(180,83,9,0.14)" />
+            <stop offset="50%" stop-color="rgba(37,99,235,0.10)" />
+            <stop offset="100%" stop-color="rgba(180,83,9,0)" />
+          </linearGradient>
+          <linearGradient id="ch-g2" x1="100%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="rgba(37,99,235,0.10)" />
+            <stop offset="100%" stop-color="rgba(13,148,136,0.04)" />
+          </linearGradient>
+        </defs>
+        <path
+          d="M-100,200 C200,150 300,350 600,280 S1000,200 1200,320 S1440,250 1540,300"
+          fill="none"
+          stroke="url(#ch-g1)"
+          stroke-width="1.5"
+          opacity="0.7"
+        />
+        <path
+          d="M-100,240 C250,190 350,390 650,310 S1050,230 1250,350 S1440,280 1540,330"
+          fill="none"
+          stroke="url(#ch-g1)"
+          stroke-width="0.8"
+          opacity="0.4"
+        />
+        <path
+          d="M-50,800 Q400,500 900,650 T1540,400"
+          fill="none"
+          stroke="url(#ch-g2)"
+          stroke-width="1"
+          opacity="0.5"
+        />
+        <path
+          d="M-50,830 Q450,530 950,670 T1540,430"
+          fill="none"
+          stroke="url(#ch-g2)"
+          stroke-width="0.6"
+          opacity="0.3"
+        />
+        <path
+          d="M200,80 Q220,60 250,70 Q270,55 290,70 Q310,60 320,80"
+          fill="none"
+          stroke="rgba(37,99,235,0.10)"
+          stroke-width="1"
+          opacity="0.6"
+        />
+        <path
+          d="M1150,750 Q1170,730 1200,740 Q1220,725 1240,740 Q1260,730 1270,750"
+          fill="none"
+          stroke="rgba(180,83,9,0.08)"
+          stroke-width="1"
+          opacity="0.5"
+        />
+        <circle cx="400" cy="120" r="2" fill="rgba(180,83,9,0.12)" />
+        <circle cx="800" cy="500" r="1.5" fill="rgba(37,99,235,0.10)" />
+        <circle cx="1250" cy="180" r="2.5" fill="rgba(180,83,9,0.08)" />
+        <circle cx="150" cy="650" r="1.8" fill="rgba(13,148,136,0.08)" />
+      </svg>
+    </div>
+    <div class="bg-glow bg-glow--warm"></div>
+    <div class="bg-glow bg-glow--blue"></div>
+
+    <!-- PC Navigation -->
+    <nav class="navbar">
+      <div class="navbar-inner">
+        <a href="index.html" class="nav-logo">
+          <span>Journey to the West</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="intro.html">Introduction</a></li>
+          <li><a href="chapters.html" class="active">Classic Chapters</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+        <button class="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Sidebar -->
+    <div class="mobile-overlay"></div>
+    <div class="mobile-sidebar">
+      <div class="sidebar-header">
+        <span>Journey to the West</span>
+      </div>
+      <ul class="sidebar-nav">
+        <li>
+          <a href="index.html"><span class="nav-icon">🏠</span>Home</a>
+        </li>
+        <li>
+          <a href="intro.html"><span class="nav-icon">📖</span>Introduction</a>
+        </li>
+        <li>
+          <a href="chapters.html" class="active"
+            ><span class="nav-icon">📜</span>Classic Chapters</a
+          >
+        </li>
+        <li>
+          <a href="gallery.html"><span class="nav-icon">🖼️</span>Gallery</a>
+        </li>
+      </ul>
+      <div class="sidebar-divider"></div>
+      <div class="sidebar-footer">© 2026 Journey to the West Fan Site</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="page-content">
+      <div class="page-title">
+        <h1>📜 Classic Chapters</h1>
+        <p>
+          Relive the most beloved story chapters of Journey to the West. Click
+          to expand for detailed reading, famous quote appreciation, and
+          character analysis
+        </p>
+        <video
+          controls
+          class="video-player"
+          style="width: 50%; border-radius: 8px; object-fit: cover; margin-top: 20px"
+        >
+          <source src="./videos/03.mp4" type="video/mp4" />
+          Your browser does not support video playback.
+        </video>
+      </div>
+
+      <!-- Chapter List -->
+      <ul class="chapter-list">
+        <!-- Chapter 1: Birth of the Monkey King -->
+        <li class="chapter-item">
+          <div class="ch-card">
+            <h3>
+              <span class="ch-num">Chapter 1</span> Birth of the Monkey King
+            </h3>
+            <p>
+              An immortal stone atop Flower Fruit Mountain splits open, and a
+              stone monkey is born. By bravely leaping into the Water Curtain
+              Cave, he is crowned Monkey King by the other monkeys.
+            </p>
+            <div class="chapter-tags">
+              <span class="chapter-tag">Origin</span>
+              <span class="chapter-tag">Flower Fruit Mountain</span>
+              <span class="chapter-tag">Water Curtain Cave</span>
+            </div>
+            <div class="chapter-detail">
+              <p><strong>[Story Summary]</strong></p>
+              <p>
+                On Flower Fruit Mountain in the Aolai Country of the Eastern
+                Continent of Superior Body, there was an immortal stone that
+                absorbed the essence of heaven and earth, the essence of the sun
+                and moon, and nurtured an immortal embryo within. One day it
+                split open, producing a stone egg that transformed into a stone
+                monkey. The monkey lived in the mountains, eating grass and
+                trees, drinking from mountain springs, picking wildflowers and
+                fruits, keeping company with wolves and insects, herding with
+                tigers and leopards, befriending deer, and bonding with gibbons.
+                One hot day, the monkeys were playing in the shade of pine trees
+                when they discovered a waterfall. They agreed: whoever could go
+                in and find the source without being harmed would be made their
+                king. The stone monkey shouted "I'll go! I'll go!" and leaped
+                into the waterfall.
+              </p>
+              <p>
+                Behind the waterfall was a natural stone house with stone pots
+                and stoves, stone bowls and basins, stone beds and benches, and
+                a stone tablet inscribed "Blessed Land of Flower Fruit Mountain,
+                Grotto-Heaven of the Water Curtain Cave." The monkey joyfully
+                jumped out and described the cave's wonders in detail. The
+                monkeys scrambled for bowls, fought over beds, and moved things
+                around. The stone monkey sat at the head and said, "You promised
+                that whoever could go in and out unharmed would be made king. I
+                have gone in and out, and found this grotto-heaven for you all
+                to sleep peacefully and enjoy the blessings of home. Why not
+                make me your king?" The monkeys all bowed and called him "Great
+                King of a Thousand Years." From then on, the stone monkey sat
+                upon the throne and dropped the word "stone" from his name,
+                calling himself the "Handsome Monkey King."
+              </p>
+              <p>
+                <strong>[Characters]</strong> Handsome Monkey King (predecessor
+                of Sun Wukong)
+              </p>
+              <p>
+                <strong>[Thematic Significance]</strong> This is the starting
+                point of the entire novel. The birth of the stone monkey
+                symbolizes the awakening of freedom and nature. His courage to
+                be the first to leap into the waterfall demonstrates a fearless
+                spirit of adventure and leadership, foreshadowing the later
+                Havoc in Heaven.
+              </p>
+              <div class="chapter-quote">
+                "In the mountains there are no calendar dates; as winter ends,
+                one does not know the year." — Describing the idyllic, isolated
+                life on Flower Fruit Mountain
+              </div>
+            </div>
+          </div>
+          <div class="chapter-img-wrap">
+            <img
+              class="chapter-item-img"
+              src="./images/captals/mhwcs.jpg"
+              alt="Birth of the Monkey King illustration"
+            />
+          </div>
+        </li>
+
+        <!-- Chapter 7: Havoc in Heaven -->
+        <!-- <li class="chapter-item">
+        <div class="ch-card">
+          <h3><span class="ch-num">Chapters 4–7</span> Havoc in Heaven</h3>
+          <p>Dissatisfied with his lowly position as Protector of the Horses, Wukong proclaims himself Great Sage Equal to Heaven, crashes the Peach Banquet, steals immortal pills, and even a hundred thousand heavenly soldiers cannot stop him.</p>
+          <div class="chapter-tags">
+            <span class="chapter-tag">Heaven</span>
+            <span class="chapter-tag">Peach Banquet</span>
+            <span class="chapter-tag">Eight Trigrams Furnace</span>
+            <span class="chapter-tag">Five Elements Mountain</span>
+          </div>
+          <div class="chapter-detail">
+            <p><strong>[Story Summary]</strong></p>
+            <p>After returning from his studies, Wukong first went to the Eastern Sea Dragon Palace to demand the Ruyi Jingu Bang and a full set of armor, then stormed the Underworld to cross out the names of all monkeys from the Book of Life and Death. The Dragon King and the King of Hell reported to Heaven. The Jade Emperor initially planned to send troops, but the Planet Venus suggested peaceful recruitment, appointing Wukong as Protector of the Horses. At first Wukong was dutiful, keeping the heavenly horses fat and strong, but when he learned the position was merely the lowest stable hand, he flew into a rage, returned to Flower Fruit Mountain, and proclaimed himself "Great Sage Equal to Heaven," raising his banner. The Jade Emperor sent Pagoda-Bearing King Li Jing with heavenly troops, but the Giant Spirit God and Prince Nezha were both defeated. The Jade Emperor had no choice but to acknowledge Wukong's title, though with no salary.</p>
+            <p>The Queen Mother held the Grand Peach Banquet, but Wukong was not invited. He transformed into the Barefoot Immortal and sneaked into the Peach Garden, eating his fill of immortal peaches. He then stumbled into the Jade Pool, drinking immortal wine and devouring all the delicacies. Drunk, he wandered into Laozi's Tushita Palace and ate all five gourds of immortal pills. When he sobered up and realized the trouble he was in, he fled back to Flower Fruit Mountain.</p>
+            <p>The Jade Emperor was furious and sent a hundred thousand heavenly soldiers to besiege Flower Fruit Mountain. The god Erlang was dispatched and fought Wukong for over three hundred rounds with no victor. Laozi then threw his Diamond Bracelet, striking Wukong's head and capturing him. Yet blades could not cut him, and lightning could not burn him. Laozi placed Wukong in the Eight Trigrams Furnace to smelt him for forty-nine days with civil and martial fire. But Wukong hid in the "Xun" position where there was wind but no fire, and the smoke gave him Fiery Golden Eyes instead. When the furnace was opened, Wukong kicked it over, grabbed his Jingu Bang, and fought from Tushita Palace all the way to the Hall of Universal Brightness, right outside the Hall of Miraculous Mist.</p>
+            <p>The Jade Emperor had no choice but to invite the Buddha from the Western Paradise. The Buddha made a bet with Wukong: if Wukong could somersault out of his palm, the Jade Emperor would yield his throne. Wukong, confident his Somersault Cloud could cover a hundred and eight thousand li, eagerly agreed. He tumbled away and saw five flesh-colored pillars, thinking he had reached the edge of the sky. He wrote "The Great Sage Equal to Heaven was here" on the pillars and urinated at their base. When he returned, he discovered the five pillars were actually the Buddha's five fingers. The Buddha turned his five fingers into the Five Elements Mountain and trapped Wukong beneath it. Wukong remained imprisoned for five hundred years.</p>
+            <p><strong>[Characters]</strong> Sun Wukong, Jade Emperor, Planet Venus, Erlang, Laozi, Buddha</p>
+            <p><strong>[Thematic Significance]</strong> The Havoc in Heaven is one of the most thrilling chapters, showcasing Wukong's spirit of rebellion against authority and pursuit of freedom. However, his ultimate defeat by the Buddha implies that "there is always someone stronger."</p>
+            <div class="chapter-quote">"If the emperor can take his turn, next year it will be my house." — Wukong's words to the Buddha</div>
+          </div>
+        </div>
+        <div class="chapter-img-wrap">
+          <img class="chapter-item-img-left" src="./images/captals/dntk.jpg" alt="Havoc in Heaven illustration">
+        </div>
+      </li> -->
+
+        <!-- Chapter 13: Birth of Tang Sanzang -->
+        <!-- <li class="chapter-item">
+        <div class="ch-card">
+          <h3><span class="ch-num">Chapter 13</span> Birth of Tang Sanzang · Imperial Command to Go West</h3>
+          <p>After Emperor Taizong's soul returns from the underworld, he holds a Grand Mass. The monk Xuanzang receives the imperial command to travel west for scriptures, embarking on the long journey.</p>
+          <div class="chapter-tags">
+            <span class="chapter-tag">Chang'an</span>
+            <span class="chapter-tag">Emperor Taizong</span>
+            <span class="chapter-tag">Guanyin's Appearance</span>
+            <span class="chapter-tag">Journey Begins</span>
+          </div>
+          <div class="chapter-detail">
+            <p><strong>[Story Summary]</strong></p>
+            <p>Tang Sanzang's secular name was Chen Yi, dharma name Xuanzang, a reincarnation of Golden Cicada. His father Chen Guangrui scored first in the imperial examinations and was traveling to take up his post in Jiangzhou with his wife Yin Wenjiao. At the Hongjiang ferry crossing, the boatman Liu Hong saw Yin Wenjiao's beauty, pushed Chen Guangrui into the river, seized his wife, and assumed his identity. Yin Wenjiao endured humiliation to protect her unborn child. When the baby was born, fearing Liu Hong's cruelty, she placed the infant on a wooden plank and set it adrift on the river. The baby was rescued by Elder Faming of Golden Mountain Temple and raised there, named "River-Flowing Child." When Xuanzang turned eighteen, the elder revealed his origins. Xuanzang found his maternal grandfather, Prime Minister Yin, and avenged his father.</p>
+            <p>In Chang'an, the Dragon King of the Jing River had bet with the fortune teller Yuan Shoucheng andarbitrarily changed the time and amount of rainfall, violating heavenly law. The dragon king begged Emperor Taizong for help, and the emperor agreed butbut failed to prevent Wei Zheng from beheading the dragon in a dream. The dragon king's ghost sued in the underworld, and Taizong's soul was summoned to testify. Judge Cui secretly changed Taizong's lifespan from thirteen to thirty-three years, allowing him to return to life. After returning, Taizong, deeply moved by karma, held a Grand Mass to release souls from suffering. The monk Xuanzang was chosen to preside over the mass.</p>
+            <p>The Bodhisattva Guanyin, disguised as a scabby monk, appeared at the mass and pointed out that the Great Vehicle scriptures were at the Thunder Monastery on Vulture Peak in the Western Paradise. Overjoyed, Taizong immediately commanded Xuanzang to travel west, swore brotherhood with him, bestowed the title "Tang Sanzang," and gave him a purple-gold alms bowl, a brocade kasaya, and a nine-ringed staff. Tang Sanzang bid farewell to Chang'an and set foot on the one-hundred-and-eight-thousand-li journey west.</p>
+            <p><strong>[Characters]</strong> Tang Sanzang (Xuanzang), Emperor Taizong, Bodhisattva Guanyin, Jing River Dragon King, Wei Zheng, Judge Cui</p>
+            <p><strong>[Thematic Significance]</strong> The story of Tang Sanzang's birth explains the origin of the pilgrimage. His difficult early life (orphaned, father murdered) foreshadows the hardships he will endure. Emperor Taizong's journey through the underworld is the direct catalyst for the pilgrimage, connecting secular politics with Buddhist faith.</p>
+            <div class="chapter-quote">"This humble monk is unworthy, but is willing to serve like a dog or horse, seeking scriptures for Your Majesty and praying for the eternal stability of your reign." — Xuanzang's oath when accepting the imperial command</div>
+          </div>
+        </div>
+      </li> -->
+
+        <!-- Chapter 27: Three Strikes at the White Bone Demon -->
+        <!-- <li class="chapter-item">
+        <div class="ch-card">
+          <h3><span class="ch-num">Chapter 27</span> Three Strikes at the White Bone Demon</h3>
+          <p>The White Bone Demon transforms three times to deceive Tang Sanzang. Sun Wukong's fiery golden eyes see through the demon's schemes, but he is misunderstood by his master and driven away.</p>
+          <div class="chapter-tags">
+            <span class="chapter-tag">White Tiger Ridge</span>
+            <span class="chapter-tag">Trust Crisis</span>
+            <span class="chapter-tag">Tightening Spell</span>
+            <span class="chapter-tag">Master-Disciple Separation</span>
+          </div>
+          <div class="chapter-detail">
+            <p><strong>[Story Summary]</strong></p>
+            <p>The four pilgrims arrived at White Tiger Ridge. Tang Sanzang was desperately hungry, so Wukong went to beg for food. The White Bone Demon first transformed into a young woman carrying food. Wukong saw through the disguise with his fiery golden eyes and struck with his staff, but the demon used the "Corpse-Departing Method" to escape, leaving a false corpse behind. Tang Sanzang recited the Tightening Spell to punish Wukong. The demon then transformed into an old woman searching for her daughter, and was again driven away by Wukong. The third time she transformed into an old man looking for his wife and daughter. Wukong summoned the local Earth God and Mountain God as witnesses, and finally killed the demon. The White Bone Demon revealed her true form — a pile of white bones with "White Bone Lady" carved on the spine. But Bajie stirred trouble: "Senior brother killed three people and fears master will recite the Tightening Spell, so he deliberately turned them into white bones to deceive master." Tang Sanzang believed it and wrote a letter of dismissal, swearing never to call Wukong disciple again. Wukong bowed tearfully and returned to Flower Fruit Mountain.</p>
+            <p><strong>[Characters]</strong> Sun Wukong, Tang Sanzang, Zhu Bajie, White Bone Demon, Earth God, Mountain God</p>
+            <p><strong>[Thematic Significance]</strong> This is one of the most heartbreaking chapters. The White Bone Demon's three transformations symbolize how "appearances" deceive the human heart — beauty, kinship, and old age, layer by layer. Tang Sanzang's mortal eyes cannot see demons, representing the limitations of judging by appearances. Bajie's stirring reflects the harm of jealousy and slander.</p>
+            <div class="chapter-quote">"Master, I would return anyway, it's just that I have not repaid master's kindness." — Wukong's sorrowful words when dismissed</div>
+          </div>
+        </div>
+      </li> -->
+
+        <!-- Battle with Red Boy -->
+        <!-- <li class="chapter-item">
+        <div class="ch-card">
+          <h3><span class="ch-num">Chapters 40–42</span> Battle with Red Boy</h3>
+          <p>Red Boy, son of the Bull Demon King, breathes Samadhi True Fire. Wukong must summon the Bodhisattva Guanyin to subdue him.</p>
+          <div class="chapter-tags">
+            <span class="chapter-tag">Fire Cloud Cave</span>
+            <span class="chapter-tag">Samadhi True Fire</span>
+            <span class="chapter-tag">Guanyin Subdues Demon</span>
+            <span class="chapter-tag">Sudhana Boy</span>
+          </div>
+          <div class="chapter-detail">
+            <p><strong>[Story Summary]</strong></p>
+            <p>The pilgrims arrived at Hao Mountain's Withered Pine Stream. Red Boy — son of the Bull Demon King and Princess Iron Fan — set a trap and kidnapped Tang Sanzang. Wukong and Bajie chased to Fire Cloud Cave and challenged him. Red Boy breathed Samadhi True Fire, which even heavenly rain could not extinguish. Wukong was nearly suffocated by smoke and summoned the Dragon Kings of the Four Seas to bring rain, but ordinary water only fed the fire like oil.</p>
+            <p>Wukong had no choice but to seek the Bodhisattva Guanyin at the South Sea. The Bodhisattva used the sweet dew from her jade vase to extinguish the fire and had Muzha borrow heavenly scimitar blades to transform into a lotus throne. Red Boy unknowingly sat on the throne and was pinned by the blades. The Bodhisattva then placed a golden band on Red Boy and recited a spell. In unbearable pain, Red Boy submitted and was accepted as the Sudhana Boy.</p>
+            <p><strong>[Characters]</strong> Sun Wukong, Red Boy, Bodhisattva Guanyin, Muzha, Dragon Kings of the Four Seas</p>
+            <p><strong>[Thematic Significance]</strong> This battle was one of the few obstacles Wukong could not overcome alone. Though Red Boy appeared as a child, he possessed the Samadhi True Fire, showing that demons cannot be judged by appearance.</p>
+            <div class="chapter-quote">"Though this brat is young, he has some skill." — Wukong's assessment of Red Boy</div>
+          </div>
+        </div>
+      </li> -->
+
+        <!-- Contest of Powers in Cart-Slow Kingdom -->
+        <!-- <li class="chapter-item">
+        <div class="ch-card">
+          <h3><span class="ch-num">Chapters 44–46</span> Contest of Powers in Cart-Slow Kingdom</h3>
+          <p>Three Taoist demons control the court of Cart-Slow Kingdom. Wukong contests them in rain-making, meditation, and beheading, displaying his divine powers.</p>
+          <div class="chapter-tags">
+            <span class="chapter-tag">Cart-Slow Kingdom</span>
+            <span class="chapter-tag">Contest</span>
+            <span class="chapter-tag">Tiger-Strength Immortal</span>
+            <span class="chapter-tag">Satirizing Power</span>
+          </div>
+          <div class="chapter-detail">
+            <p><strong>[Story Summary]</strong></p>
+            <p>The pilgrims arrived at Cart-Slow Kingdom and found monks treated as the lowest class, forced into hard labor. Twenty years earlier, during a great drought, three Taoist demons — Tiger-Strength, Deer-Strength, and Goat-Strength Immortals — successfully summoned rain and were appointed National Preceptors,and from then on controlling the court and suppressing Buddhism.</p>
+            <p>Wukong sneaked into the Three Pure Ones Temple at night and, with Bajie and Sha Monk, transformed into the Three Pure Ones statues, devouring all the offerings. The next day at court, Wukong challenged the three demons to three contests: rain-making, meditation, and beheading/disemboweling. All three demons revealed their true forms — tiger, deer, and goat spirits. The king finally realized the truth and revived Buddhism.</p>
+            <p><strong>[Characters]</strong> Sun Wukong, Zhu Bajie, Sha Monk, Tiger-Strength Immortal, Deer-Strength Immortal, Goat-Strength Immortal, King of Cart-Slow</p>
+            <p><strong>[Thematic Significance]</strong> The contest in Cart-Slow Kingdom is one of the most satirical chapters. The three demons controlled the government through rain-making and suppressed dissent, alluding to the reality of Taoist influence on politics in the Ming Dynasty court.</p>
+            <div class="chapter-quote">"You're too full of yourself — just one of you dares compete with me, Old Sun?" — Wukong's bold words to the three demons</div>
+          </div>
+        </div>
+      </li> -->
+
+        <!-- Adventures in the Kingdom of Women -->
+        <li class="chapter-item">
+          <div class="ch-card">
+            <h3>
+              <span class="ch-num">Chapters 54–55</span> Adventures in the
+              Kingdom of Women
+            </h3>
+            <p>
+              The pilgrims accidentally drink from the Mother-Child River and
+              become pregnant. The Queen of Women's Kingdom falls in love with
+              Tang Sanzang. The Scorpion Spirit kidnaps him, and Wukong summons
+              the Star Officer of Mao to defeat her.
+            </p>
+            <div class="chapter-tags">
+              <span class="chapter-tag">Western Liang Women's Kingdom</span>
+              <span class="chapter-tag">Mother-Child River</span>
+              <span class="chapter-tag">Scorpion Spirit</span>
+              <span class="chapter-tag">Love Test</span>
+            </div>
+            <div class="chapter-detail">
+              <p><strong>[Story Summary]</strong></p>
+              <p>
+                The pilgrims arrived at the borders of the Western Liang Women's
+                Kingdom. Tang Sanzang and Bajie, thirsty from the journey,
+                accidentally drank from the Mother-Child River and became
+                pregnant. Wukong obtained water from the Miscarriage Spring to
+                resolve the crisis. The Queen of Women's Kingdom, hearing that
+                Tang Sanzang was the imperial brother of Great Tang, wanted to
+                marry him and make him king. Tang Sanzang, devoted to Buddhism,
+                was unmoved. Wukong devised a plan to pretend to agree to the
+                marriage to obtain travel papers and then escape.
+              </p>
+              <p>
+                As they were about to leave, the Scorpion Spirit suddenly swept
+                Tang Sanzang away to Pipa Cave. This spirit had once listened to
+                the Buddha's lectures at Thunder Monastery, and even the
+                Tathagata was stung by her. Wukong and Bajie pursued and fought
+                her but were stung and defeated. Finally, they summoned the Star
+                Officer of Mao, who revealed his true form — a double-crested
+                rooster. He crowed once at the Scorpion Spirit, and she
+                softened, revealing her true scorpion form, which Bajie then
+                killed with his rake.
+              </p>
+              <p>
+                <strong>[Characters]</strong> Tang Sanzang, Sun Wukong, Zhu
+                Bajie, Queen of Women's Kingdom, Scorpion Spirit, Star Officer
+                of Mao
+              </p>
+              <p>
+                <strong>[Thematic Significance]</strong> The Kingdom of Women is
+                the most romantic chapter in the novel. The queen's genuine love
+                for Tang Sanzang represents the test of worldly love for a
+                pilgrim. Tang Sanzang's immunity to wealth and beauty
+                demonstrates the steadfastness of his faith.
+              </p>
+              <div class="chapter-quote">
+                "In our Western Liang Women's Kingdom, there has never been a
+                man. Now that the Imperial Brother has arrived, I am willing to
+                offer the wealth of an entire kingdom to make him my husband,
+                and I shall be his queen." — The Queen of Women's Kingdom
+              </div>
+            </div>
+          </div>
+          <div class="chapter-img-wrap">
+            <img
+              class="chapter-item-img-left"
+              src="./images/captals/neg.png"
+              alt="Kingdom of Women illustration"
+            />
+          </div>
+        </li>
+
+        <!-- Three Borrowings of the Banana Fan -->
+        <!-- <li class="chapter-item">
+        <div class="ch-card">
+          <h3><span class="ch-num">Chapters 59–61</span> Three Borrowings of the Banana Fan</h3>
+          <p>The Flaming Mountains block the way. Wukong cleverly borrows the Banana Fan three times, engaging in a battle of wits and strength with the Bull Demon King.</p>
+          <div class="chapter-tags">
+            <span class="chapter-tag">Flaming Mountains</span>
+            <span class="chapter-tag">Princess Iron Fan</span>
+            <span class="chapter-tag">Bull Demon King</span>
+            <span class="chapter-tag">Battle of Wits</span>
+          </div>
+          <div class="chapter-detail">
+            <p><strong>[Story Summary]</strong></p>
+            <p>The pilgrims arrived before the Flaming Mountains — eight hundred li of fire where not a blade of grass could grow. To extinguish the flames, they needed Princess Iron Fan's Banana Fan. But Princess Iron Fan hated Wukong deeply for having her son Red Boy captured and absolutely refused to lend the fan.</p>
+            <p><strong>First attempt:</strong> Wukong was blown fifty thousand li away by the Banana Fan. After obtaining a Wind-Calming Pill from Bodhisattva Lingji, he returned and transformed into a tiny insect to enter Princess Iron Fan's stomach, forcing her to hand over a fake fan — which only made the fire burn brighter. <strong>Second attempt:</strong> Wukong transformed into the Bull Demon King to trick the real fan away, but the Bull Demon King transformed into Bajie and tricked it back. <strong>Third attempt:</strong> Wukong confronted the Bull Demon King directly. The king transformed into a thousand-zhang white bull, and Wukong grew to match. Heavenly soldiers joined the battle, and Princess Iron Fan had no choice but to surrender the Banana Fan, extinguishing the flames of the Flaming Mountains.</p>
+            <p><strong>[Characters]</strong> Sun Wukong, Princess Iron Fan, Bull Demon King, Bodhisattva Lingji, Heavenly Soldiers</p>
+            <p><strong>[Thematic Significance]</strong> Three Borrowings of the Banana Fan is the most brilliant battle of wits in the novel. The flames of the Flaming Mountains originated from the Eight Trigrams Furnace that Wukong kicked over during the Havoc in Heaven, implying that one must eventually face the consequences of past actions.</p>
+            <div class="chapter-quote">"Sister-in-law, I'm playing inside your belly!" — Wukong's teasing words while inside Princess Iron Fan's stomach</div>
+          </div>
+        </div>
+      </li> -->
+
+        <!-- The True and False Monkey Kings -->
+        <li class="chapter-item">
+          <div class="ch-card">
+            <h3>
+              <span class="ch-num">Chapters 57–58</span> The True and False
+              Monkey Kings
+            </h3>
+            <p>
+              A Six-Eared Macaque impersonates Wukong, injures Tang Sanzang, and
+              steals the luggage. The two Wukongs are identical — even Guanyin
+              and the Jade Emperor cannot tell them apart.
+            </p>
+            <div class="chapter-tags">
+              <span class="chapter-tag">Six-Eared Macaque</span>
+              <span class="chapter-tag">Identity Crisis</span>
+              <span class="chapter-tag">Buddha Distinguishes Truth</span>
+              <span class="chapter-tag">Inner Demon Metaphor</span>
+            </div>
+            <div class="chapter-detail">
+              <p><strong>[Story Summary]</strong></p>
+              <p>
+                Wukong left in anger after being scolded by Tang Sanzang for
+                killing bandits. A demon identical to Wukong seized the
+                opportunity and appeared, injured Tang Sanzang, stole the
+                luggage and travel documents, returned to Flower Fruit Mountain,
+                and assembled his own pilgrim party. Sha Monk chased to Flower
+                Fruit Mountain to demand the luggage back but was defeated.
+              </p>
+              <p>
+                The two Wukongs were indistinguishable — even Guanyin's
+                Tightening Spell could not tell them apart, as both cried out in
+                pain. They fought up to Heaven, where the Jade Emperor's
+                Demon-Reflecting Mirror also failed. In the Underworld, the
+                listenerDiting discerned the truth but dared not reveal it.
+                Finally, they fought to the Thunder Monastery on Vulture Peak,
+                where the Buddha revealed the truth: the false Wukong was a
+                Six-Eared Macaque in disguise. The macaquein terror fled in
+                terror but was trapped under the Buddha's golden alms bowl, and
+                Wukong struck him dead with one blow.
+              </p>
+              <p>
+                <strong>[Characters]</strong> Sun Wukong, Six-Eared Macaque,
+                Tang Sanzang, Sha Monk, Bodhisattva Guanyin, Jade Emperor,
+                Bodhisattva Ksitigarbha,Diting, Buddha
+              </p>
+              <p>
+                <strong>[Thematic Significance]</strong> The True and False
+                Monkey Kings is the most philosophical chapter. The Six-Eared
+                Macaque can be interpreted as Wukong's "inner demon" — his
+                subconscious resentment and rebellion against Tang Sanzang's
+                restraints. Only the Buddha (supreme wisdom) can distinguish
+                true from false, suggesting that only complete enlightenment can
+                recognize one's true self.
+              </p>
+              <div class="chapter-quote">
+                "You all have but one mind — behold, two minds contending
+                against each other!" — The Buddha's words to his disciples
+              </div>
+            </div>
+          </div>
+          <div class="chapter-img-wrap">
+            <img
+              class="chapter-item-img other-image"
+              src="./images/captals/zjmhw.png"
+              alt="True and False Monkey Kings illustration"
+            />
+          </div>
+        </li>
+
+        <!-- Obtaining the True Scriptures -->
+        <!-- <li class="chapter-item">
+        <div class="ch-card">
+          <h3><span class="ch-num">Chapters 98–100</span> Obtaining the True Scriptures · Five Saints Achieve Buddhahood</h3>
+          <p>After enduring countless hardships, the four pilgrims finally reach Vulture Peak, obtain the true scriptures, are bestowed Buddhahood, and achieve perfect merit.</p>
+          <div class="chapter-tags">
+            <span class="chapter-tag">Vulture Peak</span>
+            <span class="chapter-tag">Blank Scriptures</span>
+            <span class="chapter-tag">Tongtian River</span>
+            <span class="chapter-tag">Five Saints Achieve Buddhahood</span>
+          </div>
+          <div class="chapter-detail">
+            <p><strong>[Story Summary]</strong></p>
+            <p>The pilgrims finally reached the Thunder Monastery on Vulture Peak andto pay respects to the Buddha. The two elders Ananda and Kasyapa led Tang Sanzang to the scripture library butsecretly demanded "human tribute" (gifts). Tang Sanzang said, "This disciple Xuanzang has traveled far and brought nothing." The elders replied, "Passing scriptures for free would let future generations starve!" Wukong threatened to report to the Buddha, and the elders reluctantly handed over the scriptures.</p>
+            <p>But when they opened the scrolls, every page was blank! Tang Sanzanghurriedly returned to Vulture Peak to complain. The Buddha laughed: "Blank scriptures are wordless true scriptures — they are also good. Your Eastern landall sentient beings areignorant, and only these can bebe passed down." But he still ordered the elders to exchange for written scriptures. This time, the elders again demanded tribute, and Tang Sanzang reluctantly offered thepurple-gold alms bowl given by Emperor Taizong, finally obtaining the written scriptures — thirty-five divisions, five thousand and forty-eight scrolls.</p>
+            <p>The pilgrimsrode the clouds east. The Bodhisattva Guanyin checked the tribulation ledger and found Tang Sanzang had onlyhad only experienced eighty tribulations, one short. She ordered theVajra warriors to drop the pilgrims by the Tongtian River. The old turtle carried them across, asking Tang Sanzang if he had asked the Buddha about his lifespan. Tang Sanzang had forgotten and could say nothing. The turtle shook, and the scriptures fell into the water. The scrolls were soaked, and several pages were damaged when dried. This was the eighty-first tribulation — "Meeting the Turtle at Tongtian River and Wetting the Scriptures."</p>
+            <p>The pilgrims brought the scriptures back to Chang'an, where Emperor Taizong personallygreeted them. The Buddha sent Eight GreatVajra warriors to bring the pilgrims back to Vulture Peak for bestowal. The fiveappeared before the Buddha, whobestowed upon them all: Tang Sanzang as Candana-punya Buddha, Sun Wukong as Victorious Fighting Buddha, Zhu Bajie as Altar Cleanser, Sha Wujing as Golden-Bodied Arhat, and the White Dragon Horse as Naga Heavenly Dragon Bodhisattva. The golden band on Wukong's head naturally disappeared. Five saints achieved Buddhahood, and merit wascomplete.</p>
+            <p><strong>[Characters]</strong> Tang Sanzang, Sun Wukong, Zhu Bajie, Sha Wujing, White Dragon Horse, Buddha, Ananda, Kasyapa, Bodhisattva Guanyin, Emperor Taizong</p>
+            <p><strong>[Thematic Significance]</strong> Obtaining the true scriptures is the final chapter, laden with meaning. The blank scripturesimplies "true scriptures have no words" — the highest wisdom cannot beconveyed in inwritten words. The missing tribulation shows that merit cannot bebe taken shortcuts with. After fourteen years ofcultivation, they finally achievethe true fruit of enlightenment, meaning "without enduring bone-chilling cold, how can one smell the fragrance of plum blossoms."</p>
+            <div class="chapter-quote">"The holy monk strives to compile the scriptures; mist and clouds along the road are butordinary. Scriptures five thousand and forty-eight; this chaptercomplete, all faces smile." — Final chapter verse</div>
+          </div>
+        </div>
+      </li> -->
+      </ul>
+    </main>
+
+    <footer class="footer">
+      <p>
+        © 2026 Journey to the West Fan Site · A Tribute to Chinese Classical
+        Literature
+      </p>
+    </footer>
+
+    <script type="module" src="js/nav.js"></script>
+  </body>
+</html>

@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Introduction — Journey to the West</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ====== Flowing line background ====== -->
+    <div class="bg-lines">
+      <svg
+        viewBox="0 0 1440 900"
+        preserveAspectRatio="xMidYMid slice"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <defs>
+          <linearGradient id="int-g1" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="rgba(37,99,235,0.15)" />
+            <stop offset="100%" stop-color="rgba(37,99,235,0)" />
+          </linearGradient>
+          <linearGradient id="int-g2" x1="50%" y1="0%" x2="50%" y2="100%">
+            <stop offset="0%" stop-color="rgba(180,83,9,0.10)" />
+            <stop offset="100%" stop-color="rgba(180,83,9,0)" />
+          </linearGradient>
+        </defs>
+        <!-- Water ripples — Buddhist dharma like water -->
+        <path
+          d="M-100,300 Q150,200 400,300 T900,280 T1440,320"
+          fill="none"
+          stroke="url(#int-g1)"
+          stroke-width="1.2"
+          opacity="0.7"
+        />
+        <path
+          d="M-100,340 Q200,260 450,340 T950,310 T1540,350"
+          fill="none"
+          stroke="url(#int-g1)"
+          stroke-width="0.8"
+          opacity="0.4"
+        />
+        <path
+          d="M-100,600 Q180,520 420,600 T880,570 T1540,620"
+          fill="none"
+          stroke="url(#int-g2)"
+          stroke-width="1"
+          opacity="0.5"
+        />
+        <!-- Lotus petal shapes — Buddhist imagery -->
+        <path
+          d="M80,700 Q120,650 160,700 Q120,680 80,700Z"
+          fill="rgba(37,99,235,0.05)"
+          stroke="rgba(37,99,235,0.10)"
+          stroke-width="0.5"
+        />
+        <path
+          d="M1300,150 Q1340,100 1380,150 Q1340,130 1300,150Z"
+          fill="rgba(180,83,9,0.05)"
+          stroke="rgba(180,83,9,0.08)"
+          stroke-width="0.5"
+        />
+        <!-- Vertical lines — bamboo scrolls / scriptures -->
+        <line
+          x1="60"
+          y1="100"
+          x2="60"
+          y2="800"
+          stroke="rgba(0,0,0,0.04)"
+          stroke-width="1"
+        />
+        <line
+          x1="80"
+          y1="120"
+          x2="80"
+          y2="780"
+          stroke="rgba(0,0,0,0.03)"
+          stroke-width="1"
+        />
+        <line
+          x1="1380"
+          y1="100"
+          x2="1380"
+          y2="800"
+          stroke="rgba(0,0,0,0.04)"
+          stroke-width="1"
+        />
+        <line
+          x1="1400"
+          y1="120"
+          x2="1400"
+          y2="780"
+          stroke="rgba(0,0,0,0.03)"
+          stroke-width="1"
+        />
+        <!-- Scattered dots -->
+        <circle cx="350" cy="180" r="2" fill="rgba(37,99,235,0.12)" />
+        <circle cx="1100" cy="450" r="1.5" fill="rgba(180,83,9,0.10)" />
+        <circle cx="700" cy="750" r="2" fill="rgba(37,99,235,0.08)" />
+      </svg>
+    </div>
+    <div class="bg-glow bg-glow--blue"></div>
+    <div class="bg-glow bg-glow--teal"></div>
+
+    <!-- PC Navigation -->
+    <nav class="navbar">
+      <div class="navbar-inner">
+        <a href="index.html" class="nav-logo">
+          <span>Journey to the West</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="intro.html" class="active">Introduction</a></li>
+          <li><a href="chapters.html">Classic Chapters</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+        <button class="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Sidebar -->
+    <div class="mobile-overlay"></div>
+    <div class="mobile-sidebar">
+      <div class="sidebar-header">
+        <span>Journey to the West</span>
+      </div>
+      <ul class="sidebar-nav">
+        <li>
+          <a href="index.html"><span class="nav-icon">🏠</span>Home</a>
+        </li>
+        <li>
+          <a href="intro.html" class="active"
+            ><span class="nav-icon">📖</span>Introduction</a
+          >
+        </li>
+        <li>
+          <a href="chapters.html"
+            ><span class="nav-icon">📜</span>Classic Chapters</a
+          >
+        </li>
+        <li>
+          <a href="gallery.html"><span class="nav-icon">🖼️</span>Gallery</a>
+        </li>
+      </ul>
+      <div class="sidebar-divider"></div>
+      <div class="sidebar-footer">© 2026 Journey to the West Fan Site</div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="page-content">
+      <div class="page-title">
+        <h1>📖 Introduction</h1>
+        <p>
+          Let us enter the world of * Journey to the West * through the life insights that Sun Wukong comprehends,and explore this great
+          classic of Chinese classical literature.
+        </p>
+
+        <video
+          controls
+          class="video-player"
+          style="
+            width: 50%;
+            border-radius: 8px;
+            object-fit: cover;
+            margin: 40px auto;
+            display: block;
+          "
+        >
+          <source src="./videos/02.mp4" type="video/mp4" />
+          Your browser does not support video playback.
+        </video>
+      </div>
+
+      <!-- Work Overview -->
+      <section class="section">
+        <h2><span class="icon">📕</span> Work Overview</h2>
+        <img
+          class="section-float-img"
+          src="./images/xyj.png"
+          alt="Journey to the West book cover"
+        />
+        <p>
+          Journey to the West is the first romantic, chapter-style novel of gods
+          and demons in ancient Chinese literature. Along with Romance of the
+          Three Kingdoms, Water Margin, and Dream of the Red Chamber, it is
+          known as one of China's Four Great Classical Novels. The book spans
+          one hundred chapters, mainly depicting the story of the monk Tang
+          Sanzang and his three disciples on their westward pilgrimage for
+          Buddhist scriptures. After enduring eighty-one tribulations, they
+          finally reach the Western Paradise to meet the Buddha and ultimately
+          achieve sainthood.
+        </p>
+        <p>
+          The book is based on the historical event of "Tang Sanzang's
+          pilgrimage for scriptures." Historically, the monk Xuanzang did travel
+          west to obtain scriptures — during the Zhenguan reign of Emperor
+          Taizong of Tang, the eminent monk defied court prohibitions and
+          traveled alone for fifty thousand li over seventeen years, reaching
+          Nalanda Temple in India to bring back six hundred and fifty-seven
+          volumes of Buddhist scriptures. This real-life feat was gradually
+          mythologized through folk retellings, and through repeated adaptations
+          in Song-Yuan storytelling scripts, Jin Dynasty theatrical works, and
+          Yuan Dynasty zaju dramas, it was ultimately transformed by Wu Cheng'en
+          through brilliant artistic processing into this immortal masterpiece.
+        </p>
+        <p>
+          Through rich and fantastical imagination, the novel constructs a grand
+          mythological world where the Heavenly Court, the Human World, and the
+          Underworld coexist. With the pilgrimage as its main thread, the book
+          connects numerous exciting stories together, each standing brilliantly
+          on its own while forming a harmonious whole. The book contains not
+          only thrilling tales of subduing demons and monsters but also profound
+          philosophical reflections — the road to the scriptures is truly a road
+          of cultivating the heart, and the eighty-one tribulations symbolize
+          life's various tests and tempering.
+        </p>
+      </section>
+
+      <!-- About the Author -->
+      <section class="section">
+        <h2><span class="icon">✍️</span> About the Author</h2>
+        <p>
+          Wu Cheng'en (c. 1500–c. 1582), courtesy name Ruzhong, pen name Sheyang
+          Hermit, was from Shanyang County, Huai'an Prefecture (present-day
+          Huai'an City, Jiangsu Province). He was a renowned novelist of the
+          Ming Dynasty. Born into a family that had declined from scholarly
+          officials to merchants, Wu was intelligent and studious from
+          childhood, reading extensively. He was described as "sharp-witted and
+          greatly learned, composing poetry and prose with ease." He had a
+          particular fondness for mythological stories and folk legends, and was
+          known for his literary talent in his youth.
+        </p>
+        <p>
+          However, Wu Cheng'en's path through the imperial examinations was
+          extremely difficult. He failed the provincial examination multiple
+          times and did not receive the rank of "Annual Tribute Student" — the
+          lowest rank in the examination system — until middle age. He once
+          studied at the National Academy in Nanjing and later served as a
+          county magistrate in Changxing, but resigned after conflicts with his
+          superiors and returned home. In his later years, he abandoned all
+          aspirations for officialdom and devoted himself entirely to writing,
+          pouring his life's talent into the creation of Journey to the West.
+        </p>
+        <p>
+          Wu Cheng'en was prolific in his lifetime, though most of his works
+          have been lost. Besides Journey to the West, he authored four volumes
+          of Collected Works of Mr. Sheyang and Records of the Yu Tripod (now
+          lost). Journey to the West is a treasure of Chinese literary history,
+          profoundly influencing later literature, drama, film, and television.
+          With his genius for imagination and deep social insight, Wu elevated a
+          folk legend into an immortal literary classic, and his literary
+          achievements stand alongside those of any world-class literary master.
+        </p>
+      </section>
+
+      <!-- Book Structure -->
+      <section class="section">
+        <h2><span class="icon">📐</span> Book Structure</h2>
+        <p>
+          Journey to the West spans one hundred chapters with a rigorous
+          structure, divided into three major parts:
+        </p>
+        <p>
+          <strong
+            >Part One (Chapters 1–7): The Origin of Sun Wukong and the Havoc in
+            Heaven.</strong
+          >
+          From the birth of the Stone Monkey, learning arts from a master,
+          obtaining treasures from the Dragon Palace, and causing havoc in the
+          Underworld, to being appointed as Protector of the Horses,
+          self-proclaiming the Great Sage Equal to Heaven, crashing the Peach
+          Banquet, stealing immortal pills, and battling a hundred thousand
+          heavenly soldiers — ultimately being imprisoned under the Five
+          Elements Mountain by the Buddha. This section is one of the most
+          exciting parts of the book, portraying Sun Wukong as a glorious figure
+          who rebels against authority and pursues freedom.
+        </p>
+        <p>
+          <strong
+            >Part Two (Chapters 8–12): The Origin of the Pilgrimage.</strong
+          >
+          This section explains Tang Sanzang's background (the murder of Chen
+          Guangrui, Xuanzang's origins as the "River-Flowing Child"), Emperor
+          Taizong's soul journey through the Underworld, the Bodhisattva
+          Guanyin's search for a pilgrim, and Tang Sanzang's imperial command to
+          travel west. This part connects secular politics with Buddhist faith,
+          establishing the framework for the pilgrimage story.
+        </p>
+        <p>
+          <strong
+            >Part Three (Chapters 13–100): The Westward Pilgrimage.</strong
+          >
+          This is the main body of the book, depicting the four pilgrims'
+          journey westward through eighty-one tribulations, subduing demons and
+          overcoming hardships, ultimately arriving at Vulture Peak to obtain
+          the true scriptures and achieve sainthood. Interspersed are numerous
+          brilliant standalone stories, such as Three Strikes at the White Bone
+          Demon, the Battle with Red Boy, the Kingdom of Women, Three Borrowings
+          of the Banana Fan, the True and False Monkey Kings, and Lion Camel
+          Ridge — each a beloved classic.
+        </p>
+      </section>
+
+      <!-- Main Characters -->
+      <section class="section">
+        <h2><span class="icon">👥</span> Main Characters</h2>
+        <div class="character-grid">
+          <div class="character-card">
+            <div class="char-emoji">
+              <img
+                style="
+                  width: 100px;
+                  height: 100px;
+                  object-fit: cover;
+                  border-radius: 50%;
+                "
+                src="./images/imgs/swk.jpg"
+                alt="Sun Wukong"
+              />
+            </div>
+            <h3>Sun Wukong</h3>
+            <div class="role">
+              Great Sage Equal to Heaven · Victorious Fighting Buddha
+            </div>
+            <p>
+              The Handsome Monkey King of the Water Curtain Cave on Flower Fruit
+              Mountain. He learned the Seventy-Two Transformations and the
+              Somersault Cloud from Patriarch Subhuti. Possessing great powers
+              and a hatred of evil, he subdued demons all along the way and was
+              the core combat strength of the pilgrim party. After the Havoc in
+              Heaven, he was imprisoned under the Five Elements Mountain by the
+              Buddha for five hundred years before being freed by Tang Sanzang.
+              Defiant yet loyal, he is the most brilliant artistic figure in the
+              entire novel.
+            </p>
+            <div class="traits">
+              <span class="trait">72 Transformations</span>
+              <span class="trait">Fiery Golden Eyes</span>
+              <span class="trait">Somersault Cloud</span>
+              <span class="trait">Ruyi Jingu Bang</span>
+            </div>
+          </div>
+
+          <div class="character-card">
+            <div class="char-emoji">
+              <img
+                style="
+                  width: 100px;
+                  height: 100px;
+                  object-fit: cover;
+                  border-radius: 50%;
+                "
+                src="./images/imgs/zbj.jpg"
+                alt=""
+              />
+            </div>
+            <h3>Zhu Bajie</h3>
+            <div class="role">Marshal Tianpeng · Altar Cleanser</div>
+            <p>
+              Formerly Marshal Tianpeng of the Heavenly Court, commanding eighty
+              thousand sailors of the Heavenly River. Drunk at the Peach
+              Banquet, he flirted with Chang'e and was banished to the mortal
+              realm, mistakenly reborn in a pig's body. Gluttonous, lazy,
+              greedy, and lecherous, he loves to tattle, yet he is also honest
+              and lovable, capable of stepping up at critical moments. He
+              embodies all the flaws of ordinary people, making him the most
+              relatable and comedic character in the novel.
+            </p>
+            <div class="traits">
+              <span class="trait">36 Transformations</span>
+              <span class="trait">Nine-Toothed Rake</span>
+              <span class="trait">Water Skills</span>
+              <span class="trait">Enormous Appetite</span>
+            </div>
+          </div>
+
+          <div class="character-card">
+            <div class="char-emoji">
+              <img
+                style="
+                  width: 100px;
+                  height: 100px;
+                  object-fit: cover;
+                  border-radius: 50%;
+                "
+                src="./images/imgs/shs.jpg"
+                alt=""
+              />
+            </div>
+            <h3>Sha Wujing</h3>
+            <div class="role">
+              Curtain-Lifting General · Golden-Bodied Arhat
+            </div>
+            <p>
+              Formerly the Curtain-Lifting General of the Heavenly Court, he was
+              banished to the mortal realm for accidentally breaking a crystal
+              goblet at the Peach Banquet and became a monster in the Flowing
+              Sand River. Honest, silent, and enduring, he carried the luggage
+              and led the horse throughout the journey, being the most
+              dependable member of the pilgrim party. He lacks Wukong's great
+              powers and Bajie's comic flair, but his loyalty and steadfastness
+              are indispensable cornerstones of the team.
+            </p>
+            <div class="traits">
+              <span class="trait">Demon-Subduing Staff</span>
+              <span class="trait">Water Combat</span>
+              <span class="trait">Loyal & Reliable</span>
+              <span class="trait">Hardworking</span>
+            </div>
+          </div>
+
+          <div class="character-card">
+            <div class="char-emoji">
+              <img
+                style="
+                  width: 100px;
+                  height: 100px;
+                  object-fit: cover;
+                  border-radius: 50%;
+                "
+                src="./images/imgs/t.jpg"
+                alt=""
+              />
+            </div>
+            <h3>Tang Sanzang</h3>
+            <div class="role">
+              Reincarnation of Golden Cicada · Candana-punya Buddha
+            </div>
+            <p>
+              The reincarnation of Golden Cicada, a disciple of the Buddha, and
+              an eminent monk of the Great Tang Dynasty. His secular name was
+              Chen Yi, and his dharma name was Xuanzang. Sent by Emperor Taizong
+              to obtain scriptures from the West, though physically powerless,
+              he possessed unwavering faith and boundless compassion. Sometimes
+              pedantic and stubborn, unable to distinguish loyal from
+              treacherous, it was precisely this devotion to Buddhist dharma and
+              compassion for all beings that sustained him through the
+              one-hundred-and-eight-thousand-li journey.
+            </p>
+            <div class="traits">
+              <span class="trait">Brocade Kasaya</span>
+              <span class="trait">Nine-Ringed Staff</span>
+              <span class="trait">Tightening Spell</span>
+              <span class="trait">Unwavering Faith</span>
+            </div>
+          </div>
+
+          <div class="character-card">
+            <div class="char-emoji">
+              <img
+                style="
+                  width: 100px;
+                  height: 100px;
+                  object-fit: cover;
+                  border-radius: 50%;
+                "
+                src="./images/blm.jpg"
+                alt=""
+              />
+            </div>
+            <h3>White Dragon Horse</h3>
+            <div class="role">
+              Third Prince of the Western Sea Dragon King · Naga Heavenly Dragon
+            </div>
+            <p>
+              The third prince of Dragon King Ao Run of the Western Sea.
+              Sentenced to death for setting fire to the luminous pearl in the
+              palace hall, the Bodhisattva Guanyin interceded and transformed
+              him into a white horse to carry Tang Sanzang westward as penance.
+              Silent and devoted throughout the journey, he once transformed
+              into a palace maid to fight the Yellow-Robed Demon during the
+              Baoxiang Kingdom tribulation, demonstrating remarkable martial
+              prowess.
+            </p>
+            <div class="traits">
+              <span class="trait">1000 Li per Day</span>
+              <span class="trait">Silent Devotion</span>
+              <span class="trait">Utterly Loyal</span>
+            </div>
+          </div>
+
+          <div class="character-card">
+            <div class="char-emoji">
+              <img
+                style="
+                  width: 100px;
+                  height: 100px;
+                  object-fit: cover;
+                  border-radius: 50%;
+                "
+                src="./images/rlfz.jpg"
+                alt=""
+              />
+            </div>
+            <h3>Buddha Tathagata</h3>
+            <div class="role">
+              Lord of the Western Paradise of Ultimate Bliss
+            </div>
+            <p>
+              The founder of Buddhism, possessing boundless power and infinite
+              wisdom. He personally imprisoned Sun Wukong under the Five
+              Elements Mountain after the Havoc in Heaven and was the ultimate
+              orchestrator of the pilgrimage. He dispatched the Bodhisattva
+              Guanyin to find the pilgrim and intervened at critical moments.
+              Tang Sanzang and his disciples ultimately obtained the true
+              scriptures before him and were all bestowed Buddhahood. The
+              Tathagata represents supreme wisdom and compassion, serving as the
+              spiritual core of the entire novel.
+            </p>
+            <div class="traits">
+              <span class="trait">Boundless Power</span>
+              <span class="trait">Infinite Wisdom</span>
+              <span class="trait">Five Elements Mountain</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Classic Villains -->
+      <section class="section">
+        <h2><span class="icon">👹</span> Classic Villains</h2>
+        <div class="character-grid">
+          <div class="character-card">
+            <div class="char-emoji">
+              <img
+                style="
+                  width: 100px;
+                  height: 100px;
+                  object-fit: cover;
+                  border-radius: 50%;
+                "
+                src="./images/imgs/nmw.jpg"
+                alt=""
+              />
+            </div>
+            <h3>Bull Demon King</h3>
+            <div class="role">
+              Great Sage Who Pacifies Heaven · Father of Red Boy
+            </div>
+            <p>
+              The foremost of the Seven Great Sages and once a sworn brother of
+              Wukong. A master martial artist capable of transforming into a
+              thousand-zhang white bull. He turned against Wukong over the
+              capture of Red Boy and battled him during the Three Borrowings of
+              the Banana Fan, ultimately surrendering under siege by heavenly
+              soldiers.
+            </p>
+          </div>
+
+          <div class="character-card">
+            <div class="char-emoji">
+              <img
+                style="
+                  width: 100px;
+                  height: 100px;
+                  object-fit: cover;
+                  border-radius: 50%;
+                "
+                src="./images/imgs/bgj.jpg"
+                alt=""
+              />
+            </div>
+            <h3>White Bone Demon</h3>
+            <div class="role">Corpse Demon of White Tiger Ridge</div>
+            <p>
+              One of the most iconic demons in the novel. She transformed three
+              times — into a young woman, an old woman, and an old man — to
+              deceive Tang Sanzang, and was ultimately killed by Wukong. Though
+              not powerful in magic, she excelled at exploiting human weaknesses
+              and successfully drove a wedge between master and disciple.
+            </p>
+          </div>
+
+          <div class="character-card">
+            <div class="char-emoji">
+              <img
+                style="
+                  width: 100px;
+                  height: 100px;
+                  object-fit: cover;
+                  border-radius: 50%;
+                "
+                src="./images/imgs/hhe.jpg"
+                alt=""
+              />
+            </div>
+            <h3>Red Boy</h3>
+            <div class="role">Holy Infant King · Sudhana (Good Wealth) Boy</div>
+            <p>
+              Son of the Bull Demon King and Princess Iron Fan, the demon king
+              of Fire Cloud Cave on Hao Mountain. He could breathe the Samadhi
+              True Fire, which even Wukong could not withstand. Later subdued by
+              the Bodhisattva Guanyin and accepted as the Sudhana Boy. Though
+              appearing as a child, he possessed immense powers.
+            </p>
+          </div>
+
+          <div class="character-card">
+            <div class="char-emoji">
+              <div class="char-emoji">
+                <img
+                  style="
+                    width: 100px;
+                    height: 100px;
+                    object-fit: cover;
+                    border-radius: 50%;
+                  "
+                  src="./images/imgs/dp.jpg"
+                  alt=""
+                />
+              </div>
+            </div>
+            <h3>Golden-Winged Great Peng</h3>
+            <div class="role">Third King of Lion Camel Ridge</div>
+            <p>
+              The Buddha's uncle (brother of the Peacock King), one of the three
+              demon kings of Lion Camel Ridge. Incredibly fast, a single flap of
+              his wings covers ninety thousand li — even Wukong's Somersault
+              Cloud cannot catch him. He was ultimately subdued by the Buddha
+              himself.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Artistic Achievements -->
+      <section class="section">
+        <h2><span class="icon">🏆</span> Artistic Achievements</h2>
+        <p>
+          The artistic achievements of Journey to the West are mainly reflected
+          in the following aspects:
+        </p>
+        <p>
+          <strong>1. Character Creation.</strong>The book successfully created a
+          series of brilliant artistic figures. Sun Wukong combines divinity
+          (Seventy-Two Transformations, Somersault Cloud), humanity (hatred of
+          evil, loyalty), and simian nature (lively, mischievous) in one figure,
+          becoming one of the most deeply rooted literary characters in Chinese
+          history. Zhu Bajie is gluttonous yet endearing, Sha Wujing is honest
+          yet taciturn, Tang Sanzang is compassionate yet pedantic — every
+          character is flesh-and-blood and vivid.
+        </p>
+        <p>
+          <strong>2. Imagination.</strong>The novel's imagination is
+          extraordinarily rich, constructing a grand mythological world where
+          the Heavenly Court, Human World, and Underworld coexist. From the
+          fairyland of Flower Fruit Mountain to the scorching heat of the
+          Flaming Mountains, from the splendor of the Dragon Palace to the gloom
+          of the Underworld, every scene is filled with fantastical wonder. The
+          various magical treasures (Ruyi Jingu Bang, Banana Fan, Purple Gold
+          Gourd) and powers (Seventy-Two Transformations, Samadhi True Fire,
+          Freezing Spell) are dazzling.
+        </p>
+        <p>
+          <strong>3. Language Art.</strong>The novel's language is humorous and
+          witty, filled with satire and criticism of real society. The
+          bureaucratic system of the Heavenly Court is a metaphor for court
+          corruption, and the varying fates of demons with or without powerful
+          connections satirize the social reality that "connections make
+          officials." The dialogue is vivid and entertaining, especially the
+          banter between Wukong and Bajie, which is irresistibly funny.
+        </p>
+        <p>
+          <strong>4. Structural Art.</strong>The book has a rigorous structure,
+          using the pilgrimage as its main thread to weave together numerous
+          exciting stories. Each standalone story is self-contained yet serves
+          the overall theme. The eighty-one tribulations embody the Buddhist
+          concept of "calamities" while maintaining a rhythm of tension and
+          relief — featuring both intense battles and lighthearted humorous
+          interludes.
+        </p>
+      </section>
+
+      <!-- Far-reaching Influence -->
+      <section class="section">
+        <h2><span class="icon">🌍</span> Far-reaching Influence</h2>
+        <p>
+          Since its publication, Journey to the West has been deeply loved by
+          readers, spreading widely and exerting far-reaching influence. It is a
+          household name not only in China but also enjoys high acclaim
+          worldwide, translated into dozens of languages including English,
+          French, German, Japanese, Russian, and Korean. The image of Sun Wukong
+          has become an important symbol of Chinese culture, representing
+          bravery, wisdom, and indomitable spirit.
+        </p>
+        <p>
+          Throughout the ages, Journey to the West has been adapted into opera,
+          animation, television series, and films. Peking Opera features
+          classics like "Havoc in Heaven" and "Three Strikes at the White Bone
+          Demon"; the animated film Havoc in Heaven (1961–1964) is the pinnacle
+          of Chinese animation; the 1986 television series Journey to the West
+          became a shared memory for generations and continues to be broadcast
+          on major channels. In recent years, animated films like The Return of
+          the Great Sage have reinterpreted this classic story from fresh
+          perspectives.
+        </p>
+        <p>
+          The spiritual core of Journey to the West — never retreating in the
+          face of difficulty, pursuing freedom without fearing authority, and
+          overcoming hardships through unity — transcends the boundaries of time
+          and space, continuing to inspire and enlighten people today. As Lu Xun
+          once said: "Cheng'en was skilled in humor; he portrayed the joys,
+          angers, sorrows, and happiness of demons so close to human nature that
+          everyone loves to read it."
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        © 2026 Journey to the West Fan Site · A Tribute to Chinese Classical
+        Literature
+      </p>
+    </footer>
+
+    <script type="module" src="js/nav.js"></script>
+  </body>
+</html>
